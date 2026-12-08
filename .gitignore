@@ -1,0 +1,25 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Agentes e documentação local de fluxo
+.agents/
+doc-proj/
+
+# Logs, temporários e ambiente
+*.log
+*.tmp
+.env
+.env.*
+
+# Dependências (caso venha a usar no futuro)
+node_modules/
+npm-debug.log*

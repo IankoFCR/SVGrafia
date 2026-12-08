@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SVGrafia — Renderizador Cartográfico JSON → SVG</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="app-shell" class="app-shell">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button
+          id="btn-toggle-sidebar"
+          class="icon-btn"
+          type="button"
+          aria-expanded="true"
+          aria-controls="sidebar"
+          title="Alternar painel lateral"
+        >
+          <span aria-hidden="true">☰</span>
+          <span class="btn-label">Painel</span>
+        </button>
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">◈</span>
+          <div>
+            <h1 id="map-title" class="map-title">Greenwood</h1>
+            <p id="stats-badge" class="stats-badge">Carregando dados...</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <span id="coords-indicator" class="hud-pill" aria-label="Coordenadas do cursor">X: —, Y: —</span>
+        <span id="zoom-indicator" class="hud-pill" aria-label="Nível de zoom">100%</span>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside id="sidebar" class="sidebar" aria-label="Controles do mapa">
+        <div class="sidebar-scroll">
+          <section class="panel-section">
+            <h2 class="section-title">Camadas</h2>
+            <div class="toggle-list">
+              <label class="toggle-item">
+                <input type="checkbox" data-layer-toggle="layer-rotulos" checked />
+                <span>Rótulos</span>
+              </label>
+              <label class="toggle-item">
+                <input type="checkbox" data-layer-toggle="layer-grid" checked />
+                <span>Grid Cartográfico</span>
+              </label>
+              <label class="toggle-item">
+                <input type="checkbox" data-layer-toggle="layer-distritos" checked />
+                <span>Casas &amp; Distritos</span>
+              </label>
+              <label class="toggle-item">
+                <input type="checkbox" data-layer-toggle="layer-relevo" checked />
+                <span>Relevo &amp; Platôs</span>
+              </label>
+              <label class="toggle-item">
+                <input type="checkbox" data-layer-toggle="layer-vias" checked />
+                <span>Estradas &amp; Escadarias</span>
+              </label>
+              <label class="toggle-item">
+                <input type="checkbox" data-layer-toggle="layer-muralhas" checked />
+                <span>Muralhas &amp; Portões</span>
+              </label>
+              <label class="toggle-item">
+                <input type="checkbox" data-layer-toggle="layer-marcos" checked />
+                <span>Marcos</span>
+              </label>
+            </div>
+
+            <div class="divider"></div>
+
+            <label class="toggle-item toggle-accent">
+              <input id="toggle-crisp-edges" type="checkbox" />
+              <span>Estética Pixel-Art (crispEdges)</span>
+            </label>
+          </section>
+
+          <section class="panel-section">
+            <h2 class="section-title">Semente Procedural (Seed)</h2>
+            <div class="seed-controls">
+              <label class="field-label" for="seed-input">Seed determinística</label>
+              <div class="input-row">
+                <input
+                  id="seed-input"
+                  class="text-input"
+                  type="text"
+                  inputmode="numeric"
+                  value="17254208"
+                />
+                <button id="btn-new-seed" class="btn btn-secondary" type="button">
+                  Re-gerar Casas
+                </button>
+              </div>
+              <p class="helper-text">
+                Altera o posicionamento procedural das construções mantendo o relevo e as vias intactos.
+              </p>
+            </div>
+          </section>
+
+          <section class="panel-section">
+            <h2 class="section-title">Exportação</h2>
+            <div class="export-grid">
+              <button id="btn-export-svg" class="btn btn-primary" type="button">
+                Baixar SVG
+              </button>
+              <button id="btn-export-png-2x" class="btn btn-secondary" type="button">
+                Baixar PNG (2x)
+              </button>
+              <button id="btn-export-png-4x" class="btn btn-secondary" type="button">
+                Baixar PNG (4x)
+              </button>
+            </div>
+          </section>
+
+          <section class="panel-section">
+            <h2 class="section-title">Dados do Mapa (JSON)</h2>
+            <label class="field-label" for="map-selector">Mapa de exemplo</label>
+            <select id="map-selector" class="select-input">
+              <option value="./greenwood.json" selected>Greenwood (GeoJSON / MFCG)</option>
+              <option value="./data/ashkaryn.json">Ashkaryn (Formato Nativo)</option>
+            </select>
+            <div class="json-actions">
+              <label class="btn btn-secondary file-btn" for="json-file-input">
+                Importar .json
+              </label>
+              <input id="json-file-input" type="file" accept=".json,application/json" hidden />
+              <button id="btn-reset-default" class="btn btn-ghost" type="button">
+                Restaurar Padrão
+              </button>
+            </div>
+
+            <label class="field-label sr-only" for="json-editor">Editor JSON do mapa</label>
+            <textarea
+              id="json-editor"
+              class="json-editor"
+              spellcheck="false"
+              rows="12"
+              placeholder="Cole ou edite o JSON do mapa aqui..."
+            ></textarea>
+
+            <button id="btn-apply-json" class="btn btn-primary btn-full" type="button">
+              Aplicar JSON
+            </button>
+
+            <p id="status-feedback" class="status-feedback" role="status" aria-live="polite"></p>
+          </section>
+        </div>
+      </aside>
+
+      <main id="viewport" class="viewport" aria-label="Área de visualização do mapa">
+        <div id="map-container" class="map-container"></div>
+
+        <div class="zoom-toolbar" role="toolbar" aria-label="Controles de zoom">
+          <button id="btn-zoom-in" class="zoom-btn" type="button" title="Aumentar zoom" aria-label="Aumentar zoom">+</button>
+          <button id="btn-zoom-out" class="zoom-btn" type="button" title="Diminuir zoom" aria-label="Diminuir zoom">−</button>
+          <button id="btn-zoom-reset" class="zoom-btn zoom-btn-text" type="button" title="Ajustar mapa à tela">Ajustar</button>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

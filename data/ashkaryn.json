@@ -1,0 +1,712 @@
+{
+  "nome": "Ashkaryn",
+  "descricao": "Mapa urbano de Ashkaryn com o Mar de Vorthis a oeste, Miravel Habitada ao norte (fazendas e áreas integradas à natureza), planícies e bosque ao sul, e Durnavar a leste em planaltos escalonados com três entradas subterrâneas (noroeste, oeste e sudoeste) e a Torre de Velaryn.",
+  "seed": 17254208,
+  "dimensoes": {
+    "largura": 1200,
+    "altura": 1600
+  },
+  "estilo_global": {
+    "cor_terra_base": "#efe9d8",
+    "cor_contorno": "#231f1c",
+    "cor_estrada": "#ebe2ce",
+    "cor_muralha": "#6e665c",
+    "cor_sombra": "#231f1c"
+  },
+  "overlay": {
+    "exibir_grid": false,
+    "tamanho_grid": 100,
+    "exibir_rotulos": false
+  },
+  "relevo": [
+    {
+      "id": "mar-vorthis",
+      "nome": "Mar de Vorthis",
+      "tipo": "oceano",
+      "elevacao": -1,
+      "cor_superficie": "#366d8c",
+      "rotulo_pos": [110, 1080],
+      "poligono": [
+        [0, 390],
+        [95, 475],
+        [175, 575],
+        [210, 670],
+        [185, 745],
+        [165, 845],
+        [225, 920],
+        [310, 965],
+        [355, 1045],
+        [345, 1135],
+        [275, 1215],
+        [245, 1300],
+        [185, 1410],
+        [135, 1525],
+        [115, 1600],
+        [0, 1600]
+      ]
+    },
+    {
+      "id": "floresta-miravel-norte",
+      "nome": "Miravel",
+      "tipo": "floresta",
+      "elevacao": 0,
+      "cor_superficie": "#72875c",
+      "rotulo_pos": [560, 150],
+      "poligono": [
+        [0, 0],
+        [1200, 0],
+        [1200, 355],
+        [1040, 385],
+        [890, 425],
+        [780, 465],
+        [695, 375],
+        [595, 345],
+        [525, 425],
+        [435, 455],
+        [340, 365],
+        [235, 355],
+        [165, 435],
+        [90, 465],
+        [0, 385]
+      ]
+    },
+    {
+      "id": "bosques-planicie-sul",
+      "nome": "Mata das Planícies",
+      "tipo": "floresta",
+      "elevacao": 0,
+      "cor_superficie": "#72875c",
+      "rotulo_pos": [420, 1520],
+      "poligono": [
+        [205, 1600],
+        [245, 1495],
+        [335, 1425],
+        [455, 1405],
+        [565, 1445],
+        [655, 1525],
+        [685, 1600]
+      ]
+    },
+    {
+      "id": "bosques-sudeste",
+      "nome": "Bosque Sudeste",
+      "tipo": "floresta",
+      "elevacao": 0,
+      "cor_superficie": "#72875c",
+      "rotulo_pos": [940, 1470],
+      "poligono": [
+        [745, 1600],
+        [755, 1475],
+        [835, 1375],
+        [945, 1315],
+        [1065, 1285],
+        [1200, 1300],
+        [1200, 1600]
+      ]
+    },
+    {
+      "id": "miravel-habitada-faixa",
+      "nome": "Miravel Habitada",
+      "tipo": "campina",
+      "elevacao": 0,
+      "cor_superficie": "#b7c993",
+      "rotulo_pos": [520, 465],
+      "poligono": [
+        [95, 470],
+        [170, 435],
+        [240, 360],
+        [345, 370],
+        [440, 455],
+        [530, 425],
+        [600, 350],
+        [700, 380],
+        [785, 465],
+        [910, 430],
+        [965, 465],
+        [875, 515],
+        [585, 535],
+        [330, 565],
+        [195, 565]
+      ]
+    },
+    {
+      "id": "rio-ashkaryn",
+      "nome": "Canal de Ashkaryn",
+      "tipo": "rio",
+      "elevacao": 0,
+      "largura": 26,
+      "cor_superficie": "#366d8c",
+      "pontos": [
+        [975, 585],
+        [845, 635],
+        [755, 735],
+        [715, 855],
+        [610, 915],
+        [475, 905],
+        [345, 975]
+      ]
+    },
+    {
+      "id": "durnavar-plato-base",
+      "nome": "Durnavar — Patamar Inferior",
+      "tipo": "plato",
+      "elevacao": 1,
+      "cor_superficie": "#c7b79c",
+      "rotulo_pos": [1030, 980],
+      "poligono": [
+        [935, 785],
+        [1025, 765],
+        [1135, 775],
+        [1185, 845],
+        [1190, 975],
+        [1160, 1085],
+        [1075, 1125],
+        [980, 1095],
+        [945, 985]
+      ]
+    },
+    {
+      "id": "durnavar-plato-medio",
+      "nome": "Durnavar — Patamar Médio",
+      "tipo": "plato",
+      "elevacao": 2,
+      "cor_superficie": "#b3a184",
+      "rotulo_pos": [1075, 650],
+      "poligono": [
+        [960, 535],
+        [1055, 505],
+        [1165, 515],
+        [1195, 595],
+        [1190, 725],
+        [1135, 780],
+        [1025, 770],
+        [965, 685]
+      ]
+    },
+    {
+      "id": "durnavar-plato-superior",
+      "nome": "Durnavar — Patamar Superior",
+      "tipo": "plato",
+      "elevacao": 3,
+      "cor_superficie": "#9c896c",
+      "rotulo_pos": [1110, 415],
+      "poligono": [
+        [985, 365],
+        [1095, 335],
+        [1195, 345],
+        [1200, 465],
+        [1155, 520],
+        [1045, 515],
+        [975, 455]
+      ]
+    }
+  ],
+  "vias": {
+    "estrada_principal": [
+      {
+        "id": "via-radial-norte-sul",
+        "nome": "Avenida Central",
+        "largura": 14,
+        "pontos": [
+          [565, 515],
+          [580, 685],
+          [605, 840],
+          [580, 1045],
+          [565, 1245],
+          [625, 1410],
+          [715, 1590]
+        ]
+      },
+      {
+        "id": "via-radial-oeste-leste",
+        "nome": "Via da Cidadela a Durnavar",
+        "largura": 14,
+        "pontos": [
+          [295, 835],
+          [445, 835],
+          [605, 840],
+          [785, 825],
+          [945, 815],
+          [1045, 845]
+        ]
+      },
+      {
+        "id": "via-anel-interno",
+        "nome": "Anel da Praça Central",
+        "largura": 11,
+        "pontos": [
+          [605, 735],
+          [705, 775],
+          [715, 875],
+          [635, 945],
+          [530, 925],
+          [495, 825],
+          [545, 745],
+          [605, 735]
+        ]
+      },
+      {
+        "id": "via-anel-medio",
+        "nome": "Anel Urbano",
+        "largura": 10,
+        "pontos": [
+          [575, 610],
+          [765, 625],
+          [865, 755],
+          [855, 945],
+          [725, 1110],
+          [525, 1145],
+          [385, 1025],
+          [375, 765],
+          [465, 635],
+          [575, 610]
+        ]
+      },
+      {
+        "id": "via-sudeste-planicies",
+        "nome": "Estrada das Planícies",
+        "largura": 12,
+        "pontos": [
+          [855, 1135],
+          [975, 1215],
+          [1190, 1265]
+        ]
+      }
+    ],
+    "estrada_secundaria": [
+      {
+        "id": "rua-norte-miravel",
+        "nome": "Caminho de Miravel",
+        "largura": 9,
+        "pontos": [
+          [355, 560],
+          [335, 435],
+          [265, 315],
+          [145, 225]
+        ]
+      },
+      {
+        "id": "rua-miravel-leste",
+        "nome": "Trilha das Fazendas",
+        "largura": 8,
+        "pontos": [
+          [195, 515],
+          [345, 485],
+          [575, 485],
+          [765, 495],
+          [895, 445],
+          [945, 365]
+        ]
+      },
+      {
+        "id": "rua-porto-sul",
+        "nome": "Rua do Cais",
+        "largura": 9,
+        "pontos": [
+          [365, 965],
+          [425, 1095],
+          [345, 1245]
+        ]
+      },
+      {
+        "id": "rua-durnavar-norte",
+        "nome": "Alameda de Durnavar Alto",
+        "largura": 9,
+        "pontos": [
+          [885, 535],
+          [985, 485],
+          [1065, 435]
+        ]
+      }
+    ],
+    "escadaria": [
+      {
+        "id": "escada-durnavar-base-medio",
+        "nome": "Escadaria do Patamar Médio",
+        "largura": 13,
+        "pontos": [
+          [1025, 795],
+          [1045, 745]
+        ]
+      },
+      {
+        "id": "escada-durnavar-medio-superior",
+        "nome": "Escadaria do Patamar Superior",
+        "largura": 13,
+        "pontos": [
+          [1065, 545],
+          [1085, 485]
+        ]
+      }
+    ],
+    "ponte": [
+      {
+        "id": "ponte-canal-oeste",
+        "nome": "Ponte do Porto",
+        "largura": 16,
+        "pontos": [
+          [460, 890],
+          [485, 920]
+        ]
+      },
+      {
+        "id": "ponte-canal-sul",
+        "nome": "Ponte Central",
+        "largura": 16,
+        "pontos": [
+          [595, 898],
+          [615, 932]
+        ]
+      },
+      {
+        "id": "ponte-canal-leste",
+        "nome": "Ponte de Durnavar",
+        "largura": 16,
+        "pontos": [
+          [740, 720],
+          [770, 748]
+        ]
+      },
+      {
+        "id": "molhe-cidadela",
+        "nome": "Molhe Norte",
+        "largura": 11,
+        "pontos": [
+          [190, 910],
+          [225, 1015]
+        ]
+      },
+      {
+        "id": "molhe-porto",
+        "nome": "Molhe Sul",
+        "largura": 11,
+        "pontos": [
+          [315, 1075],
+          [235, 1045]
+        ]
+      }
+    ]
+  },
+  "distritos": [
+    {
+      "id": "ashkaryn-anel-central",
+      "nome": "Coração de Ashkaryn",
+      "rotulo_pos": [605, 780],
+      "poligono": [
+        [435, 650],
+        [755, 635],
+        [835, 815],
+        [765, 1015],
+        [545, 1045],
+        [415, 915]
+      ],
+      "construcoes": {
+        "densidade": "alta",
+        "alinhamento": "quarteiroes",
+        "tamanho_medio": 18,
+        "cor_telhado": "#e69d42",
+        "eixo_angulo": 12
+      }
+    },
+    {
+      "id": "ashkaryn-bairro-norte",
+      "nome": "Bairro Norte",
+      "rotulo_pos": [565, 575],
+      "poligono": [
+        [240, 575],
+        [565, 520],
+        [875, 515],
+        [845, 645],
+        [445, 655],
+        [285, 685]
+      ],
+      "construcoes": {
+        "densidade": "alta",
+        "alinhamento": "quarteiroes",
+        "tamanho_medio": 18,
+        "cor_telhado": "#df933b",
+        "eixo_angulo": -8
+      }
+    },
+    {
+      "id": "ashkaryn-bairro-leste",
+      "nome": "Encosta de Velaryn",
+      "rotulo_pos": [865, 885],
+      "poligono": [
+        [775, 645],
+        [925, 615],
+        [960, 885],
+        [895, 1110],
+        [745, 1045]
+      ],
+      "construcoes": {
+        "densidade": "alta",
+        "alinhamento": "quarteiroes",
+        "tamanho_medio": 17,
+        "cor_telhado": "#d98938",
+        "eixo_angulo": 22
+      }
+    },
+    {
+      "id": "ashkaryn-distrito-portuario",
+      "nome": "Distrito Portuário",
+      "rotulo_pos": [385, 1140],
+      "poligono": [
+        [335, 975],
+        [545, 1035],
+        [735, 1115],
+        [565, 1235],
+        [325, 1265],
+        [295, 1165],
+        [365, 1055]
+      ],
+      "construcoes": {
+        "densidade": "alta",
+        "alinhamento": "quarteiroes",
+        "tamanho_medio": 18,
+        "cor_telhado": "#e3983e",
+        "eixo_angulo": -18
+      }
+    },
+    {
+      "id": "miravel-habitada-fazendas",
+      "nome": "Miravel Habitada",
+      "rotulo_pos": [485, 445],
+      "poligono": [
+        [120, 480],
+        [245, 375],
+        [340, 385],
+        [445, 465],
+        [595, 365],
+        [700, 390],
+        [785, 475],
+        [905, 445],
+        [875, 510],
+        [565, 525],
+        [325, 555],
+        [205, 555]
+      ],
+      "construcoes": {
+        "densidade": "baixa",
+        "alinhamento": "organico",
+        "tamanho_medio": 15,
+        "cor_telhado": "#cf9455",
+        "restricao_estrutural": "sem_construcoes_complexas_respeito_natureza"
+      }
+    },
+    {
+      "id": "durnavar-casas-inferior",
+      "nome": "Durnavar Baixo",
+      "rotulo_pos": [1035, 945],
+      "poligono": [
+        [955, 815],
+        [1125, 805],
+        [1145, 1055],
+        [975, 1065]
+      ],
+      "construcoes": {
+        "densidade": "alta",
+        "alinhamento": "quarteiroes",
+        "tamanho_medio": 15,
+        "cor_telhado": "#c97a4b",
+        "eixo_angulo": -10
+      }
+    },
+    {
+      "id": "durnavar-casas-medio",
+      "nome": "Durnavar Médio",
+      "rotulo_pos": [1065, 645],
+      "poligono": [
+        [980, 560],
+        [1140, 545],
+        [1145, 745],
+        [990, 750]
+      ],
+      "construcoes": {
+        "densidade": "alta",
+        "alinhamento": "quarteiroes",
+        "tamanho_medio": 15,
+        "cor_telhado": "#bd6d42",
+        "eixo_angulo": -8
+      }
+    },
+    {
+      "id": "durnavar-casas-superior",
+      "nome": "Durnavar Alto",
+      "rotulo_pos": [1085, 425],
+      "poligono": [
+        [1005, 385],
+        [1135, 365],
+        [1145, 495],
+        [1015, 495]
+      ],
+      "construcoes": {
+        "densidade": "alta",
+        "alinhamento": "quarteiroes",
+        "tamanho_medio": 14,
+        "cor_telhado": "#ad5e39",
+        "eixo_angulo": -12
+      }
+    },
+    {
+      "id": "arrabalde-sul-planicies",
+      "nome": "Arrabalde Sul",
+      "rotulo_pos": [615, 1320],
+      "poligono": [
+        [485, 1255],
+        [755, 1215],
+        [775, 1385],
+        [515, 1415]
+      ],
+      "construcoes": {
+        "densidade": "baixa",
+        "alinhamento": "organico",
+        "tamanho_medio": 16,
+        "cor_telhado": "#dca052"
+      }
+    }
+  ],
+  "muralhas": [
+    {
+      "id": "muralha-ashkaryn",
+      "nome": "Muralha de Ashkaryn",
+      "espessura": 7,
+      "fechada": true,
+      "pontos": [
+        [205, 585],
+        [330, 570],
+        [565, 515],
+        [735, 535],
+        [895, 495],
+        [945, 625],
+        [955, 785],
+        [995, 925],
+        [1055, 1025],
+        [995, 1135],
+        [855, 1135],
+        [725, 1215],
+        [565, 1245],
+        [435, 1265],
+        [315, 1275],
+        [295, 1185],
+        [375, 1065],
+        [345, 965],
+        [285, 905],
+        [185, 865],
+        [185, 745],
+        [235, 675]
+      ]
+    },
+    {
+      "id": "muralha-cidadela",
+      "nome": "Muralha da Cidadela",
+      "espessura": 7,
+      "fechada": true,
+      "pontos": [
+        [185, 745],
+        [295, 755],
+        [305, 895],
+        [185, 865]
+      ]
+    }
+  ],
+  "portoes": [
+    {
+      "id": "portao-norte",
+      "nome": "Portão Norte",
+      "pos": [565, 515],
+      "largura": 22
+    },
+    {
+      "id": "portao-nordeste",
+      "nome": "Portão de Miravel Leste",
+      "pos": [775, 525],
+      "largura": 20
+    },
+    {
+      "id": "portao-durnavar-medio",
+      "nome": "Portão de Durnavar",
+      "pos": [952, 745],
+      "largura": 22
+    },
+    {
+      "id": "portao-sudeste",
+      "nome": "Portão das Planícies",
+      "pos": [855, 1135],
+      "largura": 22
+    },
+    {
+      "id": "portao-sul",
+      "nome": "Portão Sul",
+      "pos": [565, 1245],
+      "largura": 22
+    },
+    {
+      "id": "portao-cidadela",
+      "nome": "Portão da Cidadela",
+      "pos": [300, 825],
+      "largura": 20
+    }
+  ],
+  "marcos": [
+    {
+      "id": "praca-central",
+      "nome": "Praça Central",
+      "tipo": "praca",
+      "pos": [605, 840],
+      "raio": 38
+    },
+    {
+      "id": "praca-mercado-oeste",
+      "nome": "Praça do Mercado",
+      "tipo": "praca",
+      "pos": [445, 775],
+      "raio": 24
+    },
+    {
+      "id": "praca-porto",
+      "nome": "Praça do Porto",
+      "tipo": "praca",
+      "pos": [525, 1085],
+      "raio": 22
+    },
+    {
+      "id": "cidadela-ashkaryn",
+      "nome": "Cidadela",
+      "tipo": "fortaleza",
+      "pos": [235, 815],
+      "raio": 34
+    },
+    {
+      "id": "torre-velaryn",
+      "nome": "Torre de Velaryn",
+      "tipo": "torre_arcana",
+      "pos": [975, 895],
+      "raio": 30
+    },
+    {
+      "id": "entrada-durnavar-superior",
+      "nome": "Entrada Norte de Durnavar",
+      "tipo": "entrada_subterranea",
+      "pos": [1135, 365],
+      "raio": 20,
+      "direcao_abertura": "noroeste"
+    },
+    {
+      "id": "entrada-durnavar-meio",
+      "nome": "Entrada Central de Durnavar",
+      "tipo": "entrada_subterranea",
+      "pos": [1165, 635],
+      "raio": 20,
+      "direcao_abertura": "oeste"
+    },
+    {
+      "id": "entrada-durnavar-inferior",
+      "nome": "Entrada Sul de Durnavar",
+      "tipo": "entrada_subterranea",
+      "pos": [1125, 1045],
+      "raio": 20,
+      "direcao_abertura": "sudoeste"
+    }
+  ]
+}
